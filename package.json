@@ -1,0 +1,13 @@
+{
+  "name": "blaak",
+  "version": "1.0.0",
+  "description": "Proyecto B L A A K con formularios para empleados",
+  "scripts": {
+    "build": "tsc",
+    "start": "live-server --open=./index.html"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "live-server": "^1.2.2"
+  }
+}
